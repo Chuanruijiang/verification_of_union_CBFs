@@ -18,6 +18,6 @@
     },
     "jupyter.notebookFileRoot": "./union_cbfs_acc_2026",
     "githubPullRequests.codingAgent.uiIntegration": true,
-    "python-envs.defaultEnvManager": "ms-python.python:conda",
-    "python-envs.defaultPackageManager": "ms-python.python:conda"
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python-envs.defaultPackageManager": "ms-python.python:pip"
 }
