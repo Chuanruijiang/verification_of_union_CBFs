@@ -1,8 +1,20 @@
 # Union-CBF Verification Framework
 
 ## Overview
+This project verifies safety filters that use switching control barrier functions (CBFs) to keep a system within a nonconvex safe region. The safe region is represented as a union of simpler convex regions, each described by its own CBF. As the system moves, a switching policy selects which CBF the filter enforces, keeping the trajectory within the overall safe region.
+The following videos show the The code base verifies safety conditions for keeping a control affine system safe inside a **union** of safe regions.
 
-This code base verifies safety conditions for keeping a control affine system safe inside a **union** of safe regions.
+## Demo
+
+
+
+https://github.com/user-attachments/assets/94072af9-7e78-4f46-a7a0-20aec5545a4e
+
+
+
+https://github.com/user-attachments/assets/6bce76bd-925a-4ebe-ada6-101ec0f49dd8
+
+
 
 ---
 
@@ -18,7 +30,7 @@ There are $N$ Control Barrier Functions (CBFs) $h_1(x)$,..., $h_{N_h}(x)$ and th
 
 ## Switching Safe Controller
 
-The union safety is acheived by a **switching CBF-QP controller** selects among $N_h$ quadratic programs, one per CBF:
+The union safety is achieved by a **switching CBF-QP controller** selects among $N_h$ quadratic programs, one per CBF:
 
 $$
 \begin{aligned}
@@ -64,7 +76,9 @@ The paper of this project is published in American Control Conference (ACC), 202
 
 ## Repository Structure
 
-``` 
+```
+crazyflie_impl/          # the code of motion capture system based flight control client
+
 union_cbf_base/          # core libraries
     - controller:        # defines the switching CBF-QP controller.
     - union_cbf_I:       # Main script for Verif-I.
@@ -87,12 +101,9 @@ pip install -r requirements.txt
 pip install -e .
 ```
 
-## Dependencies
+## Crazyflie Implementation
 
 See [requirements.txt](requirements.txt). Core dependencies include `numpy`, `scipy`, `cvxpy`, and a compatible SOS solver (MOSEK).
 
 
-## Crazyflie motion-capture example
-
-The Crazyflie example includes a NatNet receiver, a motion-capture client, and an
-offline single-integrator simulator. See the [Crazyflie setup guide](crazyflie_impl/README.md).
+The Crazyflie example includes a NatNet receiver, a motion-capture client and the codes for the implemented CBF safety filters. See the [Crazyflie setup guide](crazyflie_impl/README.md).
