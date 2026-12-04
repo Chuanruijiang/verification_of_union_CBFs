@@ -91,3 +91,8 @@ pip install -e .
 
 See [requirements.txt](requirements.txt). Core dependencies include `numpy`, `scipy`, `cvxpy`, and a compatible SOS solver (MOSEK).
 
+
+## Crazyflie motion-capture example
+
+The Crazyflie example includes a NatNet receiver, a motion-capture client, and an
+offline single-integrator simulator. See the [Crazyflie setup guide](crazyflie_impl/README.md).
