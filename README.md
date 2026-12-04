@@ -105,5 +105,4 @@ pip install -e .
 
 See [requirements.txt](requirements.txt). Core dependencies include `numpy`, `scipy`, `cvxpy`, and a compatible SOS solver (MOSEK).
 
-
-The Crazyflie example includes a NatNet receiver, a motion-capture client and the codes for the implemented CBF safety filters. See the [Crazyflie setup guide](crazyflie_impl/README.md).
+The Crazyflie example includes a NatNet receiver, a motion-capture client and the codes for the implemented CBF safety filters. See the [Crazyflie setup guide](crazyflie_impl/README.md). More demo comparisons between the switching CBFs and existing methods are also listed in the Section 'Horizon_Vel_CMD experiments' in the [Crazyflie setup guide](crazyflie_impl/README.md). 
